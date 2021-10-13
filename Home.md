@@ -4,7 +4,7 @@
 
 Librería que contiene en su interior 4 algoritmos de ordenamiento: bubble, insertion, quick y selection sort. Cada uno estos algoritmos tiene 3 test, con el fin de probar dos posibles casos generales y un caso cuando la lista tiene solo un elemento.
 
-## API funciones de ordenamiento incluidas
+## API - Funciones de ordenamiento incluidas
 
 - bubble_sort(lista)
 - insertion_sort(lista)
